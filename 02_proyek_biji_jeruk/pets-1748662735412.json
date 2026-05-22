@@ -1,0 +1,98 @@
+[
+  {
+    "color": "green",
+    "type": "deno",
+    "size": "nano",
+    "name": "Deploydocus"
+  },
+  {
+    "color": "gray",
+    "type": "totoro",
+    "size": "nano",
+    "name": "Oscar"
+  },
+  {
+    "color": "gray",
+    "type": "rocky",
+    "size": "nano",
+    "name": "Miss Marble"
+  },
+  {
+    "color": "yellow",
+    "type": "rubber-duck",
+    "size": "nano",
+    "name": "Psyduck"
+  },
+  {
+    "color": "gray",
+    "type": "cockatiel",
+    "size": "nano",
+    "name": "Diva"
+  },
+  {
+    "color": "purple",
+    "type": "bunny",
+    "size": "nano",
+    "name": "Lily"
+  },
+  {
+    "color": "yellow",
+    "type": "rubber-duck",
+    "size": "nano",
+    "name": "Bubba"
+  },
+  {
+    "color": "brown",
+    "type": "snail",
+    "size": "nano",
+    "name": "Taggy"
+  },
+  {
+    "color": "purple",
+    "type": "mod",
+    "size": "nano",
+    "name": "Purple Pal"
+  },
+  {
+    "color": "paint beige",
+    "type": "horse",
+    "size": "nano",
+    "name": "Seabiscuit"
+  },
+  {
+    "color": "yellow",
+    "type": "clippy",
+    "size": "nano",
+    "name": "Molly"
+  },
+  {
+    "color": "gray",
+    "type": "totoro",
+    "size": "nano",
+    "name": "トトロ"
+  },
+  {
+    "color": "green",
+    "type": "deno",
+    "size": "nano",
+    "name": "Herby"
+  },
+  {
+    "color": "gray",
+    "type": "cockatiel",
+    "size": "nano",
+    "name": "Baquack Obama"
+  },
+  {
+    "color": "akita",
+    "type": "dog",
+    "size": "nano",
+    "name": "Uggie"
+  },
+  {
+    "color": "paint beige",
+    "type": "horse",
+    "size": "nano",
+    "name": "Seabiscuit"
+  }
+]

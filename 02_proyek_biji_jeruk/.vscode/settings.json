@@ -1,0 +1,8 @@
+{
+    "git.ignoreLimitWarning": true,
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.associations": {
+        "iostream": "cpp"
+    },
+    "github.copilot.chat.codeGeneration.useInstructionFiles": true
+}
